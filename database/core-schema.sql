@@ -1,0 +1,1 @@
+-- Core service database schema placeholder.

@@ -1,0 +1,56 @@
+import { Routes } from '@angular/router';
+import { LoginComponent } from './features/auth/login/login.component';
+import { RegisterComponent } from './features/auth/register/register.component';
+import { HomeComponent } from './features/home/home.component';
+import { ProductsComponent } from './features/products/products.component';
+import { ProductDetailsComponent } from './features/product-details/product-details.component';
+import { CartComponent } from './features/cart/cart.component';
+import { CheckoutComponent } from './features/checkout/checkout.component';
+import { WishlistComponent } from './features/wishlist/wishlist.component';
+import { AiAssistantComponent } from './features/ai-assistant/ai-assistant.component';
+import { ProfileComponent } from './features/account/profile/profile.component';
+import { OrderHistoryComponent } from './features/account/order-history/order-history.component';
+import { PaymentHistoryComponent } from './features/account/payment-history/payment-history.component';
+import { MyReturnsComponent } from './features/account/my-returns/my-returns.component';
+import { ComplaintsComponent } from './features/account/complaints/complaints.component';
+import { FeedbackComponent } from './features/account/feedback/feedback.component';
+import { DashboardComponent } from './features/admin/dashboard/dashboard.component';
+import { ManageProductsComponent } from './features/admin/manage-products/manage-products.component';
+import { ManageInventoryComponent } from './features/admin/manage-inventory/manage-inventory.component';
+import { ManageOrdersComponent } from './features/admin/manage-orders/manage-orders.component';
+import { ManageReturnsComponent } from './features/admin/manage-returns/manage-returns.component';
+import { DefectiveInventoryComponent } from './features/admin/defective-inventory/defective-inventory.component';
+import { ManageComplaintsComponent } from './features/admin/manage-complaints/manage-complaints.component';
+import { ViewFeedbackComponent } from './features/admin/view-feedback/view-feedback.component';
+import { AdminAiAssistantComponent } from './features/admin/ai-assistant/ai-assistant.component';
+import { NavbarComponent } from './shared/navbar/navbar.component';
+import { FooterComponent } from './shared/footer/footer.component';
+import { ProductCardComponent } from './shared/product-card/product-card.component';
+
+export const routes: Routes = [
+  { path: 'auth/login', component: LoginComponent },
+  { path: 'auth/register', component: RegisterComponent },
+  { path: 'home', component: HomeComponent },
+  { path: 'products', component: ProductsComponent },
+  { path: 'product-details', component: ProductDetailsComponent },
+  { path: 'cart', component: CartComponent },
+  { path: 'checkout', component: CheckoutComponent },
+  { path: 'wishlist', component: WishlistComponent },
+  { path: 'ai-assistant', component: AiAssistantComponent },
+  { path: 'account/profile', component: ProfileComponent },
+  { path: 'account/order-history', component: OrderHistoryComponent },
+  { path: 'account/payment-history', component: PaymentHistoryComponent },
+  { path: 'account/my-returns', component: MyReturnsComponent },
+  { path: 'account/complaints', component: ComplaintsComponent },
+  { path: 'account/feedback', component: FeedbackComponent },
+  { path: 'admin/dashboard', component: DashboardComponent },
+  { path: 'admin/manage-products', component: ManageProductsComponent },
+  { path: 'admin/manage-inventory', component: ManageInventoryComponent },
+  { path: 'admin/manage-orders', component: ManageOrdersComponent },
+  { path: 'admin/manage-returns', component: ManageReturnsComponent },
+  { path: 'admin/defective-inventory', component: DefectiveInventoryComponent },
+  { path: 'admin/manage-complaints', component: ManageComplaintsComponent },
+  { path: 'admin/view-feedback', component: ViewFeedbackComponent },
+  { path: 'admin/ai-assistant', component: AdminAiAssistantComponent },
+  { path: '**', redirectTo: '' },
+];
